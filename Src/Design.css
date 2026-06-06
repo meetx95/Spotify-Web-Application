@@ -1,0 +1,255 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: -apple-system, "SF Pro Display", sans-serif;
+  font-family: "Montserrat";
+}
+body {
+  background: #000;
+  color: white;
+}
+
+/* Navbar */
+nav {
+  /* background: red; */
+  display: flex;
+  justify-content: space-between;
+  height: 4rem;
+}
+.left-part {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo {
+  font-size: 25px;
+  margin: 1rem;
+}
+.home-icon {
+  font-size: 15px;
+  background-color: #1f1f1f;
+  color: rgb(179, 179, 179);
+  padding: 10px;
+  border-radius: 50%;
+  margin: 0 1rem;
+}
+.home-icon:hover {
+  color: #fff;
+  transform: scale(1.05);
+}
+.search-box {
+  display: flex;
+  background: #1f1f1f;
+  align-items: center;
+  height: 3rem;
+  width: 30rem;
+  border-radius: 20rem;
+  border: none;
+}
+.search-box:hover {
+  background: #2e2e2e;
+  border: 1px solid #4b4b4b;
+}
+.search-icon {
+  font-size: 18px;
+  color: #b3b3b3;
+  padding: 0 0.7rem;
+}
+.search-box:hover .search-icon {
+  color: #fff;
+}
+.inputbox {
+  background: #00000000;
+  color: #fff;
+  font-size: 1rem;
+  width: 80%;
+  height: 69%;
+  border: none;
+  border-right: 1px solid #b3b3b3;
+}
+.browse {
+  font-size: 18px;
+  margin-left: 15px;
+}
+
+.right-part {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+}
+.right-A {
+  height: 1.7rem;
+  margin: 0 2rem;
+  padding: 0 2rem;
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  border-right: 2px solid #b3b3b3;
+}
+.navtext {
+  color: #b3b3b3;
+  padding: 0 0.5rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.5s ease;
+}
+.navtext:hover {
+  color: #fff;
+  transform: scale(1.05);
+}
+.right-B {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+}
+.right-B button {
+  height: 3rem;
+  width: 7rem;
+  border-radius: 8rem;
+  border: none;
+  font-weight: 700;
+  margin: 0 10px;
+  transition: 0.5s ease;
+}
+
+.right-B button:hover {
+  transform: scale(1.05);
+}
+
+/* Dashboard */
+.dashboard {
+  min-width: 98vh;
+  height: 80vh;
+  margin-top: 2vh;
+  display: flex;
+  justify-content: space-around;
+}
+.left {
+  background-color: #121212;
+  border-radius: 10px;
+  width: 25%;
+  height: 100%;
+}
+.right {
+  background-color: #121212;
+  border-radius: 10px;
+  width: 74%;
+  height: 100%;
+}
+
+.liabrary {
+  margin: 1rem 1.5rem;
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+}
+.liabrary p {
+  font-weight: 600;
+}
+
+.liabrary div {
+  background-color: #1f1f1f;
+  color: #b3b3b3;
+  font-size: 2rem;
+  width: 3rem;
+  height: 3rem;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 30rem;
+  transition: 0.5s ease;
+}
+.info div:hover {
+  color: #3a3a3a;
+}
+.info-container {
+  height: 80%;
+  margin-top: 2rem;
+}
+.info {
+  background-color: #1f1f1f;
+  height: 22%;
+  width: 98%;
+  border-radius: 10px;
+  margin: 1rem 0;
+}
+
+.info h4 {
+  font-weight: 600;
+  font: 0.9rem;
+  padding: 1.3rem 0 0.5rem 1rem;
+}
+
+.info p {
+  font-size: 0.8rem;
+  padding-left: 1rem;
+  color: #b3b3b3;
+}
+
+.info button {
+  background-color: #fff;
+  color: #000;
+  font-weight: 600;
+  padding: 0.6rem 0.8rem;
+  border: none;
+  margin: 1rem 1rem;
+  border-radius: 8rem;
+  transition: 0.5s ease;
+}
+
+.info button:hover {
+  transform: scale(1.05);
+  background-color: #e6e6e6;
+}
+
+/* Music card */
+.music-card img {
+  weight: 8rem;
+  height: 8rem;
+  border-radius: 5px;
+  object-fit: cover;
+  object-position: center;
+}
+.music-card {
+  width: 10rem;
+  height: 15rem;
+  padding: 0.7rem;
+  border-radius: 5px;
+  margin: 2rem;
+  position: relative;
+}
+.music-card:hover {
+  background-color: #222;
+}
+.music-dashboard {
+  margin: 2rem 0 2rem 2rem;
+}
+.songs {
+  margin: 2rem 0;
+  display: flex;
+  overflow-x: auto;
+  /* scrollbar-width: none; */
+}
+.img-title {
+  margin: 0.7rem;
+}
+.img-desc {
+  font-size: 0.8rem;
+  color: #3a3a3a;
+}
+.music-play-btn {
+  color: #00b300;
+  font-size: 2.2rem;
+  background-color: #000000;
+  border-radius: 20rem;
+  width: 2.2rem;
+  display: flex;
+  position: absolute;
+  transform: translate(85px, -42px);
+  opacity: 0;
+}
+.music-card:hover .music-play-btn {
+  opacity: 1;
+}
